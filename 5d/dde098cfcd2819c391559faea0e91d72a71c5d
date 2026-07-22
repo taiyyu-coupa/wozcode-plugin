@@ -1,0 +1,43 @@
+docs/deepwiki/architecture.md
+  s_721fdbf7ddd777::t_a6e0026d6a66d1 8-51
+  s_721fdbf7ddd777::t_a579a1643e65cb 1-7
+docs/deepwiki/README.md
+  s_721fdbf7ddd777::t_a6e0026d6a66d1 1-34
+docs/deepwiki/agents-commands.md
+  s_721fdbf7ddd777::t_a6e0026d6a66d1 8-45
+  s_721fdbf7ddd777::t_a579a1643e65cb 1-7
+docs/deepwiki/configuration-auth-telemetry.md
+  s_721fdbf7ddd777::t_a579a1643e65cb 1-7
+  s_721fdbf7ddd777::t_a6e0026d6a66d1 8-43
+docs/deepwiki/runtime-data-flow.md
+  s_721fdbf7ddd777::t_a6e0026d6a66d1 8-71
+  s_721fdbf7ddd777::t_a579a1643e65cb 1-7
+docs/deepwiki/testing-operations.md
+  s_721fdbf7ddd777::t_a579a1643e65cb 1-7
+  s_721fdbf7ddd777::t_a6e0026d6a66d1 8-49
+docs/deepwiki/risks-limitations.md
+  s_721fdbf7ddd777::t_a579a1643e65cb 1-7
+  s_721fdbf7ddd777::t_a6e0026d6a66d1 8-57
+docs/deepwiki/getting-started.md
+  s_721fdbf7ddd777::t_a579a1643e65cb 1-7
+  s_721fdbf7ddd777::t_a6e0026d6a66d1 8-39
+docs/deepwiki/overview.md
+  s_721fdbf7ddd777::t_a6e0026d6a66d1 8-33
+  s_721fdbf7ddd777::t_a579a1643e65cb 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.15",
+  "base_commit_sha": "5ddde098cfcd2819c391559faea0e91d72a71c5d",
+  "prompts": {},
+  "sessions": {
+    "s_721fdbf7ddd777": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f8233-94de-7612-af52-ac96f4f21c00",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "Cloud Agent BF Bot <agent-bf@coupa.com>"
+    }
+  }
+}
